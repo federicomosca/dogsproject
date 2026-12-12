@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dogsproject</title>
+</head>
+<body>
+    <a id="download-mt"
+   href="https://github.com/federicomosca/measure-twice/releases/latest">
+  Scarica Measure Twice
+</a>
+<script>
+(function () {
+  var a = document.getElementById('download-mt');
+  if (!a) return;
+  fetch('https://api.github.com/repos/federicomosca/measure-twice/releases/latest')
+    .then(function (r) { return r.json(); })
+    .then(function (rel) {
+      var asset = (rel.assets || []).find(function (x) {
+        return /_x64-setup\.exe$/i.test(x.name) && !/\.sig$/i.test(x.name);
+      });
+      if (!asset) return;
+      a.href = asset.browser_download_url;
+      if (rel.tag_name) a.textContent = 'Scarica Measure Twice ' + rel.tag_name;
+    })
+    .catch(function () {});
+})();
+</script>
+</body>
+</html>
