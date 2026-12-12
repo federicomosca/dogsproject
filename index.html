@@ -1,38 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>dogsproject</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Measure Twice</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #008080;
+      color: #000;
+      font-family: Tahoma, "MS Sans Serif", Verdana, sans-serif;
+      font-size: 15px;
+      line-height: 1.45;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      box-sizing: border-box;
+    }
+
+    .window {
+      width: min(560px, 100%);
+      background: #c0c0c0;
+      border: 2px solid #fff;
+      border-right-color: #404040;
+      border-bottom-color: #404040;
+      box-shadow: 4px 4px 0 #000;
+    }
+
+    .titlebar {
+      background: linear-gradient(90deg, #000080, #1084d0);
+      color: #fff;
+      font-weight: bold;
+      padding: 3px 8px;
+      font-size: 13px;
+    }
+
+    .content {
+      margin: 3px;
+      padding: 16px 16px 18px;
+      border: 2px solid #fff;
+      border-right-color: #808080;
+      border-bottom-color: #808080;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 4px;
+      padding: 6px 18px;
+      background: #c0c0c0;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      border: 2px solid #fff;
+      border-right-color: #404040;
+      border-bottom-color: #404040;
+    }
+
+    .btn:active {
+      border-color: #404040 #fff #fff #404040;
+      padding: 7px 17px 5px 19px;
+    }
+  </style>
 </head>
 <body>
-  <span>Ciao, clicca il link qui sotto per scaricare Measure Twice!
-Si tratta di un software open source e gratuito per gestione e monitoraggio di progetti.
-È local-first, non devi far altro che scaricarlo e iniziare a usarlo; 
-non è richiesta la creazione di un account e i tuoi dati, criptati o non, restano sulla tua macchina (ma puoi esportarli!).
-In futuro forse avrà una versione web e una mobile, ma per il momento è solo un'applicazione desktop.
-È nei piani anche una versione per Linux, ma per il momento è disponibile solo per Windows.
-  </span>
-    <a id="download-mt"
-   href="https://github.com/federicomosca/measure-twice/releases/latest">
-  Scarica Measure Twice
-</a>
-<script>
-(function () {
-  var a = document.getElementById('download-mt');
-  if (!a) return;
-  fetch('https://api.github.com/repos/federicomosca/measure-twice/releases/latest')
-    .then(function (r) { return r.json(); })
-    .then(function (rel) {
-      var asset = (rel.assets || []).find(function (x) {
-        return /_x64-setup\.exe$/i.test(x.name) && !/\.sig$/i.test(x.name);
-      });
-      if (!asset) return;
-      a.href = asset.browser_download_url;
-      if (rel.tag_name) a.textContent = 'Scarica Measure Twice ' + rel.tag_name;
-    })
-    .catch(function () {});
-})();
-</script>
+  <div class="window">
+    <div class="titlebar">Measure Twice</div>
+    <div class="content">
+      <p>Ciao, clicca il pulsante qui sotto per scaricare Measure Twice!</p>
+      <p>Si tratta di un software open source e gratuito per gestione e monitoraggio di progetti.</p>
+      <p>È local-first, non devi far altro che scaricarlo e iniziare a usarlo; non è richiesta la creazione di un account e i tuoi dati, criptati o non, restano sulla tua macchina (ma puoi esportarli!).</p>
+      <p>In futuro forse avrà una versione web e una mobile, ma per il momento è solo un'applicazione desktop.</p>
+      <p>È nei piani anche una versione per Linux, ma per il momento è disponibile solo per Windows.</p>
+      <a id="download-mt" class="btn" href="https://github.com/federicomosca/measure-twice/releases/latest">Scarica Measure Twice</a>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var a = document.getElementById('download-mt');
+      if (!a) return;
+      fetch('https://api.github.com/repos/federicomosca/measure-twice/releases/latest')
+        .then(function (r) { return r.json(); })
+        .then(function (rel) {
+          var asset = (rel.assets || []).find(function (x) {
+            return /_x64-setup\.exe$/i.test(x.name) && !/\.sig$/i.test(x.name);
+          });
+          if (!asset) return;
+          a.href = asset.browser_download_url;
+          if (rel.tag_name) a.textContent = 'Scarica Measure Twice ' + rel.tag_name;
+        })
+        .catch(function () {});
+    })();
+  </script>
 </body>
 </html>
