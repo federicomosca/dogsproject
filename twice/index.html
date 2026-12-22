@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twice per Windows</title>
+<meta name="claude:search" content="Pagina di presentazione di Twice, app gratuita e open source per Windows che aiuta chi lavora nell'IT a pianificare e gestire i propri progetti. Mostra il metodo, le funzioni con schermate, dove stanno i dati e come scaricarla. Sfondo verde scuro con cerchi concentrici.">
+<meta name="description" content="Twice è l'app gratuita e open source per chi lavora nell'IT e vuole gestire i propri progetti partendo da un piano. I dati restano sul tuo PC.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--deep:#0f3a29;--deep2:#174e38;--green:#2f7d5b;--mint:#b5f5d8;--paper:#eef2ef;--ink:#17211c;--soft:#46544c;--rust:#c46a3a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Inter,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,p,figure,ol,ul{margin:0}
+h1{font-size:clamp(36px,5.4vw,60px);line-height:1.04;letter-spacing:-.03em;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
+h3{font-size:22px;line-height:1.25;letter-spacing:-.01em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+img{display:block;width:100%;height:auto}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+section{padding-block:clamp(56px,8vw,112px)}
+
+.top{background:var(--deep);color:#fff;position:relative;overflow:clip}
+.rings{position:absolute;left:50%;top:clamp(300px,34vw,430px);width:max(1500px,130vw);translate:-50% 0}
+.top>.wrap{position:relative}
+nav{display:flex;align-items:center;gap:8px 26px;padding-block:18px;font-size:16px}
+nav a{text-decoration:none;padding-block:10px}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;margin-right:auto}
+.logo img{width:30px}
+.intro{text-align:center;padding-top:clamp(32px,5vw,64px);display:grid;justify-items:center;gap:20px}
+.intro p{max-width:62ch;font-size:19px;color:#d9ebe2}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:10px 26px;border-radius:12px;background:var(--mint);color:#0b2c1f;font-weight:600;text-decoration:none}
+.btn:hover{background:#fff}
+.intro .fine{font-size:15px;color:#b9d3c7}
+.hero{margin:36px auto 0;width:min(1080px,100%)}
+.hero .shot{border-radius:16px 16px 0 0}
+.seg{display:flex;justify-content:center;gap:4px;margin:0 auto 14px;padding:4px;width:max-content;border-radius:12px;background:#0a2b1e}
+.seg button{font:inherit;font-size:15px;min-height:44px;padding:4px 18px;border:0;border-radius:9px;background:none;color:#d9ebe2;cursor:pointer}
+.seg [aria-pressed=true]{background:var(--deep2);color:#fff;font-weight:600}
+
+.shot{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px;overflow:hidden;box-shadow:0 1px 0 #0002,0 24px 60px -18px #06221766}
+.head{display:grid;gap:14px;max-width:44rem;margin-bottom:clamp(36px,5vw,64px)}
+.head p{color:var(--soft)}
+.step{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:center}
+.step+.step{margin-top:clamp(56px,7vw,104px)}
+.step:nth-of-type(even)>div{order:2}
+.step:nth-of-type(even){grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.step>div{display:grid;gap:12px}
+.step b{color:var(--green);font-weight:600}
+.step h3{font-size:clamp(24px,2.6vw,32px);line-height:1.15;letter-spacing:-.02em}
+.step p{color:var(--soft)}
+kbd{font:600 15px Inter,sans-serif;background:var(--paper);border:1px solid #cdd7d1;border-bottom-width:3px;border-radius:6px;padding:2px 7px;color:var(--ink);white-space:nowrap}
+
+.paper{background:var(--paper)}
+.box{border-radius:20px;padding:20px 24px 24px;display:grid;gap:14px}
+.box strong{font-size:19px}.box span{display:block;font-size:16px}
+.b0{background:#fff;box-shadow:0 0 0 1px #cdd7d1}.b1{background:var(--deep);color:#fff}.b2{background:var(--green);color:#fff}.b3{background:#cfe6da;color:var(--ink)}
+.b4{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.b4 div{background:#fff;border-radius:12px;padding:14px 16px;font-size:16px}
+.org{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:center}
+.org .head{margin:0}
+
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.trio figure{display:grid;gap:18px;align-content:start}
+.trio .shot{box-shadow:0 0 0 1px #d5ded9}
+.trio img{aspect-ratio:45/31;object-fit:cover;object-position:left top}
+figcaption{display:grid;gap:8px;color:var(--soft)}figcaption h3{color:var(--ink)}
+
+.data{background:var(--deep);color:#fff}
+.data .org{align-items:start}
+.data .head p{color:#d9ebe2}
+.data ul{list-style:none;padding:0;border-top:1px solid #ffffff40}
+.data li{padding:18px 0;border-bottom:1px solid #ffffff40;color:#d9ebe2}
+.data li strong{display:block;color:#fff;font-size:19px}
+
+.why{display:grid;gap:18px;font-size:19px}.why>*{max-width:46rem}
+.why p{color:var(--soft)}
+.get{background:var(--mint)}
+.get .org{align-items:start}
+.get .btn{background:var(--deep);color:#fff;justify-self:start}.get .btn:hover{background:#000}
+.get .head p{color:#234b3a}
+.get ol{padding-left:1.3em;display:grid;gap:12px}
+.warn{background:#fff;border-radius:18px;padding:26px 28px;display:grid;gap:14px}
+footer{background:var(--deep);color:#d9ebe2;font-size:16px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;padding-block:28px}
+footer span{margin-right:auto}footer a{padding-block:8px}
+
+dialog{border:0;padding:0;max-width:none;max-height:none;width:100%;height:100%;background:#0a2b1ef5}
+dialog::backdrop{background:none}
+dialog .scroll{height:100%;overflow:auto;display:grid;padding:72px 16px 16px}
+dialog img{width:min(1280px,100%);margin:auto;border-radius:10px}
+dialog button{position:fixed;right:16px;top:14px;min-height:44px;padding:4px 18px;border:0;border-radius:10px;background:#fff;color:var(--ink);font:600 16px Inter,sans-serif;cursor:pointer}
+@media(max-width:820px){
+ .step,.step:nth-of-type(even),.org{grid-template-columns:minmax(0,1fr)}
+ .step:nth-of-type(even)>div{order:0}
+ .trio{grid-template-columns:minmax(0,1fr);gap:44px}
+ dialog img{width:900px;max-width:none}
+}
+@media(max-width:560px){
+ nav a:not(.logo){display:none}
+ .b4{grid-template-columns:minmax(0,1fr)}
+ .box{padding:16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+ <svg class="rings" viewBox="0 0 1000 1000" aria-hidden="true"><g fill="none" stroke-width="58"><circle cx="500" cy="500" r="470" stroke="#174e38"/><circle cx="500" cy="500" r="350" stroke="#1f6247"/><circle cx="500" cy="500" r="230" stroke="#2f7d5b"/></g></svg>
+ <div class="wrap">
+  <nav aria-label="Principale">
+   <a class="logo" href="#"><img src="favicon.svg" alt="" width="30" height="30">Twice</a>
+   <a href="#metodo">Metodo</a><a href="#dati">I tuoi dati</a><a href="#funzioni">Funzioni</a>
+  </nav>
+  <div class="intro">
+   <h1>Sai sempre da dove riprendere</h1>
+   <p>Twice è l’app per chi lavora nell’IT e vuole gestire i propri progetti con un piano chiaro. Tutto resta sul tuo PC, sotto il tuo controllo.</p>
+   <a class="btn" data-download href="https://github.com/federicomosca/twice/releases/latest">Scarica per Windows</a>
+   <p class="fine">Gratuita e open source. Non serve un account.</p>
+  </div>
+  <div class="hero">
+   <div class="seg" role="group" aria-label="Tema dell’app"><button type="button" id="chiaro" aria-pressed="true">Chiaro</button><button type="button" id="scuro" aria-pressed="false">Scuro</button></div>
+   <button class="shot" type="button"><img id="heroimg" src="img/pickup.webp" width="2560" height="1600" alt="La pagina Pickup di Twice: le attività aperte, raggruppate per progetto e cliente"></button>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="paper"><div class="wrap org">
+ <h2>Prima il piano, poi il codice</h2>
+ <div class="why"><p>La fretta di iniziare si paga dopo, quando scopri che una parte andava pensata meglio e certi errori si potevano evitare.</p><p>Twice nasce per questo: dedicare più tempo all’analisi, e poi lavorare seguendo un piano.</p></div>
+</div></section>
+
+<section id="metodo"><div class="wrap">
+ <div class="head"><h2>Un metodo per la giornata, non solo una lista</h2><p>Pianifichi, sviluppi, rilasci e fai il punto con i colleghi. In ogni momento sai cosa è fatto e cosa manca.</p></div>
+
+ <article class="step"><div><b>Pickup</b><h3>Riprendi da dove avevi lasciato</h3><p>Hai sempre sott’occhio tutte le attività da fare, così non ne perdi di vista nessuna. E con uno sguardo capisci come stanno andando i progetti.</p><p><kbd>Alt + P</kbd></p></div>
+ <button class="shot" type="button"><img loading="lazy" src="img/pickup-dettaglio.webp" width="1800" height="1190" alt="Pickup: due progetti in evidenza con le loro attività"></button></article>
+
+ <article class="step"><div><b>Pipeline</b><h3>Sai sempre cosa portare in collaudo</h3><p>Dopo settimane di sviluppo è facile dimenticare quali componenti hai toccato. Pipeline ne tiene l’elenco, e con un clic li fai avanzare fino alla produzione.</p></div>
+ <button class="shot" type="button"><img loading="lazy" src="img/pipeline.webp" width="1800" height="1040" alt="Pipeline: componenti finiti divisi tra Sviluppo e Collaudo"></button></article>
+
+ <article class="step"><div><b>SAL</b><h3>Arrivi preparato al punto della situazione</h3><p>Per ogni progetto hai la fase in cui si trova e le note su cosa è successo e cosa viene dopo. I SAL passati restano nello storico.</p><p><kbd>Alt + S</kbd></p></div>
+ <button class="shot" type="button"><img loading="lazy" src="img/sal.webp" width="1800" height="1180" alt="SAL del giorno: fase e note per ogni progetto"></button></article>
+
+ <article class="step"><div><b>Learn</b><h3>Un problema risolto diventa una lezione</h3><p>Trasformi un’attività in una lezione e la raccogli in un libro per argomento. Il collegamento ti ricorda da quale problema è nata.</p><p><kbd>Alt + L</kbd></p></div>
+ <button class="shot" type="button"><img loading="lazy" src="img/learn.webp" width="1800" height="1040" alt="Learn: lezioni raggruppate in libri per argomento"></button></article>
+</div></section>
+
+<section class="data" id="dati"><div class="wrap org">
+ <div class="head"><h2>I tuoi dati restano sul tuo PC</h2><p>Twice gira sul tuo computer. È una scelta precisa: niente cloud, meno rischi di fughe di dati e controllo totale su quello che scrivi.</p></div>
+ <ul>
+  <li><strong>Nessuna registrazione</strong>Non lasci email né dati personali.</li>
+  <li><strong>Leggera e veloce</strong>Pesa circa 2,5 MB. Si apre subito e inizi a lavorare.</li>
+  <li><strong>Cifratura con password</strong>Proteggi l’archivio con una password: senza, non si apre.</li>
+  <li><strong>Backup automatico</strong>Scegli tu la cartella e se farlo ogni giorno o ogni settimana.</li>
+  <li><strong>Esporta e importa</strong>Per passare a un altro PC porti con te un file.</li>
+ </ul>
+</div></section>
+
+<section class="paper"><div class="wrap org">
+ <div class="head"><h2>Ogni cosa ha il suo posto</h2><p>Il lavoro è organizzato in modo gerarchico, dal cliente al singolo passo. Così un progetto grande diventa una serie di cose che sai come affrontare.</p></div>
+ <div class="box b0"><div><strong>Vault</strong><span>Tutto il tuo lavoro</span></div>
+ <div class="box b1"><div><strong>Account</strong><span>Il cliente</span></div>
+  <div class="box b2"><div><strong>Project</strong><span>Un suo progetto</span></div>
+   <div class="box b3"><div><strong>Tema</strong><span>Un problema da risolvere o qualcosa da sviluppare</span></div>
+    <div class="b4"><div><strong>Item</strong><span>Il primo passo</span></div><div><strong>Item</strong><span>Il passo dopo</span></div><div><strong>Item</strong><span>L’ultimo passo</span></div></div>
+ </div></div></div></div>
+</div></section>
+
+<section id="funzioni"><div class="wrap">
+ <div class="head"><h2>Quello che ti serve intorno al lavoro</h2></div>
+ <div class="trio">
+  <figure><button class="shot" type="button"><img loading="lazy" src="img/time.webp" width="1800" height="1120" alt="Time: ore registrate nel mese, colorate per cliente"></button><figcaption><h3>Tempo</h3><p>Avvia un timer su quello che stai facendo. Poi vedi quante ore è costato ogni progetto, per giorno, settimana, mese o anno.</p></figcaption></figure>
+  <figure><button class="shot" type="button"><img loading="lazy" src="img/calendar.webp" width="1800" height="1280" alt="Calendar: scadenze e attività del mese"></button><figcaption><h3>Calendario</h3><p>Scadenze e attività pianificate. Vedi subito cosa ti aspetta nei prossimi giorni.</p></figcaption></figure>
+  <figure><button class="shot" type="button"><img loading="lazy" src="img/notes.webp" width="1800" height="1280" alt="Notes: spazio per scrivere e note recenti"></button><figcaption><h3>Note</h3><p>Premi <kbd>Alt + N</kbd> e scrivi. Hai sempre una pagina pronta per un appunto al volo, così non ti perdi niente.</p></figcaption></figure>
+ </div>
+</div></section>
+
+<section><div class="wrap why">
+ <h2>Perché l’ho fatta</h2>
+ <p>Avevo adattato Obsidian per gestire le mie attività. Ha funzionato, finché non ho voluto cose che lì erano troppo macchinose da costruire. Così mi sono fatto l’app che mi serviva, e l’ho voluta in locale per stare tranquillo sui miei dati.</p>
+ <p>Poi l’ho resa più flessibile, perché potesse servire anche ad altri che lavorano nell’IT.</p>
+ <p>Federico</p>
+</div></section>
+
+<section class="get" id="scarica"><div class="wrap org">
+ <div class="head"><h2>Prova Twice</h2><p>È gratuita. Serve Windows a 64 bit. Al primo avvio trovi dati di esempio e una breve visita guidata.</p>
+ <a class="btn" data-download href="https://github.com/federicomosca/twice/releases/latest">Scarica per Windows</a></div>
+ <div class="warn"><h3>Windows potrebbe avvisarti</h3><p>L’installer non ha ancora una firma digitale a pagamento, quindi Windows può mostrare “PC protetto da Windows”. Se l’hai scaricato da qui:</p>
+ <ol><li>premi “Ulteriori informazioni”;</li><li>controlla che il nome del file inizi con TWICE;</li><li>premi “Esegui comunque”.</li></ol>
+ <p>Su un PC aziendale l’installazione può essere bloccata: in quel caso chiedi a chi lo gestisce.</p></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>Twice è un progetto di Federico, open source con licenza MIT</span><a href="../">Dogs Project</a><a href="https://github.com/federicomosca/twice/releases">Versioni</a><a href="https://github.com/federicomosca/twice">GitHub</a></div></footer>
+
+<dialog id="zoom" aria-label="Schermata ingrandita"><button type="button">Chiudi</button><div class="scroll"><img alt=""></div></dialog>
+
+<script>
+{
+ const $=(s,r=document)=>r.querySelector(s), all=s=>document.querySelectorAll(s);
+ // Schermata grande al clic
+ const zoom=$('#zoom'), big=$('img',zoom);
+ all('.shot').forEach(b=>b.addEventListener('click',()=>{const i=$('img',b);big.src=i.src;big.alt=i.alt;zoom.showModal()}));
+ zoom.addEventListener('click',e=>{if(e.target!==big)zoom.close()});
+ // Tema chiaro o scuro nella schermata principale
+ const hero=$('#heroimg');
+ const theme=dark=>{hero.src=dark?'img/pickup-scuro.webp':'img/pickup.webp';$('#scuro').setAttribute('aria-pressed',dark);$('#chiaro').setAttribute('aria-pressed',!dark)};
+ $('#chiaro').addEventListener('click',()=>theme(false));
+ $('#scuro').addEventListener('click',()=>theme(true));
+ // Il pulsante punta all'installer dell'ultima versione; se GitHub non risponde resta il link alla pagina delle versioni
+ fetch('https://api.github.com/repos/federicomosca/twice/releases/latest').then(r=>r.ok?r.json():Promise.reject()).then(rel=>{
+  const f=(rel.assets||[]).find(a=>/_x64-setup\.exe$/i.test(a.name));
+  if(f)all('[data-download]').forEach(a=>{a.href=f.browser_download_url;a.textContent='Scarica per Windows, '+rel.tag_name});
+ }).catch(()=>{});
+}
+</script>
+</body>
+</html>
