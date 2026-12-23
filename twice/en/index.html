@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Twice for Windows</title>
-<meta name="claude:search" content="Presentation page for Twice, a free, open source Windows app that helps people who work in IT plan and manage their projects. It is local-first and has no AI agent inside. Shows the method, the features with screenshots and how to download it. Dark green background with concentric circles.">
-<meta name="description" content="Twice is the free, open source app for people who work in IT and want to manage their projects starting from a plan. Local-first, no in-app agent: your data stays on your PC.">
+<meta name="claude:search" content="Presentation page for Twice, a free, open source Windows app to plan and manage IT projects. Light, local-first, no AI agent. With an interactive console to try and screenshots of the features. Dark green background with concentric circles.">
+<meta name="description" content="Twice is the free, essential app for people who work in IT: plan, write everything down where you need it and lose nothing. Light, local-first, no in-app agent.">
 <link rel="alternate" hreflang="it" href="https://www.dogsproject.it/twice/">
 <link rel="alternate" hreflang="en" href="https://www.dogsproject.it/twice/en/">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
@@ -24,14 +24,14 @@ try{if(localStorage.getItem('tema')==='chiaro')document.documentElement.dataset.
  <div class="wrap">
   <nav aria-label="Main">
    <a class="logo" href="#"><img src="../favicon.svg" alt="" width="30" height="30">Twice</a>
-   <a href="#dati">Your data</a><a href="#metodo">Method</a><a href="#funzioni">Features</a><a class="gh" href="https://github.com/federicomosca/twice">GitHub</a>
+   <a href="#console">Console</a><a href="#dati">Your data</a><a href="#funzioni">Features</a><a class="gh" href="https://github.com/federicomosca/twice">GitHub</a>
    <div class="flags" role="group" aria-label="Language"><a href="../" lang="it" hreflang="it" aria-label="Italiano" title="Italiano"><svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#fff" d="M0 0h30v20H0z"/><path fill="#009246" d="M0 0h10v20H0z"/><path fill="#ce2b37" d="M20 0h10v20H20z"/></svg></a><a href="./" lang="en" hreflang="en" aria-label="English" title="English" aria-current="page"><svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 30 20M30 0 0 20"/><path stroke="#c8102e" stroke-width="1.6" d="m0 0 30 20M30 0 0 20"/><path stroke="#fff" stroke-width="6.6" d="M15 0v20M0 10h30"/><path stroke="#c8102e" stroke-width="4" d="M15 0v20M0 10h30"/></svg></a></div>
   </nav>
   <div class="intro">
-   <h1>Always know where to pick up</h1>
-   <p>Twice is the app for people who work in IT and want to manage their projects with a clear plan. It’s local-first: everything stays on your PC, under your control.</p>
+   <h1>Measure twice, cut once</h1>
+   <p>Twice is the essential app for people who work in IT. Plan, write everything down where you need it, and lose nothing along the way.</p>
    <div class="acts"><a class="btn" data-download href="https://github.com/federicomosca/twice/releases/latest">Download for Windows</a><a class="btn line" href="https://github.com/federicomosca/twice">View on GitHub</a></div>
-   <p class="fine">Free and open source. No account, no in-app agent.</p>
+   <p class="fine">Free, and it will stay free. No account, no in-app agent.</p>
   </div>
   <div class="hero">
    <div class="seg" role="group" aria-label="Theme"><button type="button" id="chiaro" aria-pressed="false">Light</button><button type="button" id="scuro" aria-pressed="true">Dark</button></div>
@@ -43,43 +43,46 @@ try{if(localStorage.getItem('tema')==='chiaro')document.documentElement.dataset.
 <main>
 <section class="paper"><div class="wrap org">
  <h2>Plan first, code later</h2>
- <div class="why"><p>Rushing to start costs you later, when you find out that a part needed more thought and some mistakes could have been avoided.</p><p>That’s why Twice exists: to spend more time on analysis, and then work by following a plan.</p></div>
+ <div class="why"><p>Rushing to start costs you later. Twice helps you think it through first, and then work by following a plan.</p></div>
+</div></section>
+
+<section id="console"><div class="wrap console">
+ <div><h2>Everything at hand</h2><p>A console of buttons and keyboard shortcuts: whichever page you need, you get there right away. Try it.</p>
+  <div class="keys" role="group" aria-label="Twice console"><button type="button" data-go="time" aria-pressed="false"><span>Time</span><kbd>Alt + T</kbd></button><button type="button" data-go="pipeline" aria-pressed="false"><span>Pipeline</span><kbd>Alt + P</kbd></button><button type="button" data-go="calendar" aria-pressed="false"><span>Calendar</span><kbd>Alt + D</kbd></button><button type="button" data-go="learn" aria-pressed="false"><span>Books</span><kbd>Alt + L</kbd></button><button type="button" data-go="sal" aria-pressed="false"><span>Progress</span><kbd>Alt + S</kbd></button><button type="button" data-go="notes" aria-pressed="false"><span>Notes</span><kbd>Alt + N</kbd></button><button type="button" data-go="accounts" aria-pressed="false"><span>Accounts</span></button><button type="button" data-go="projects" aria-pressed="false"><span>Projects</span></button><button type="button" data-go="pickup" aria-pressed="true"><span>Pickup</span><kbd>Alt + U</kbd></button></div></div>
+ <div class="stage"><button class="shot" type="button"><img id="pagina" loading="lazy" src="../img/en/console/pickup-scuro.webp" width="1600" height="1000" alt="The Pickup page in Twice" data-alt="The {} page in Twice"></button><div class="hot" aria-hidden="true"><button type="button" data-go="time" tabindex="-1" title="Time"></button><button type="button" data-go="pipeline" tabindex="-1" title="Pipeline"></button><button type="button" data-go="calendar" tabindex="-1" title="Calendar"></button><button type="button" data-go="learn" tabindex="-1" title="Books"></button><button type="button" data-go="sal" tabindex="-1" title="Progress"></button><button type="button" data-go="notes" tabindex="-1" title="Notes"></button><button type="button" data-go="accounts" tabindex="-1" title="Accounts"></button><button type="button" data-go="projects" tabindex="-1" title="Projects"></button><button type="button" data-go="pickup" tabindex="-1" title="Pickup"></button></div></div>
 </div></section>
 
 <section class="data" id="dati"><div class="wrap">
  <h2>Local-first, no in-app agent</h2>
  <div class="duo">
-  <div><h3>Your data stays on your PC</h3><p>Twice runs on your computer and saves everything there. No cloud, less risk of data leaks and full control over what you write. It works without internet too.</p></div>
-  <div><h3>No AI reads your work</h3><p>There is no agent inside Twice. Your notes and your customers’ information are not sent to any model.</p></div>
+  <div><h3>Your data stays on your PC</h3><p>No cloud and no account. What you write stays under your control, even without internet.</p></div>
+  <div><h3>No AI reads your work</h3><p>There is no agent inside Twice. Your notes and your customers’ information don’t go to any model.</p></div>
  </div>
  <ul>
-  <li><strong>No sign-up</strong>You don’t give an email or any personal data.</li>
+  <li><strong>Password encryption</strong>Your vault opens only with your password.</li>
+  <li><strong>Automatic backup</strong>Every day or every week, in the folder you choose.</li>
   <li><strong>No hidden connections</strong>Twice looks for updates only if you ask it to.</li>
-  <li><strong>Password encryption</strong>Protect your vault with a password. It can also lock itself when you step away.</li>
-  <li><strong>Automatic backup</strong>You choose the folder, and whether it runs every day or every week.</li>
-  <li><strong>Export and import</strong>To move to another PC, you take one file with you.</li>
-  <li><strong>Light and fast</strong>The download is just over 3 MB. It opens right away and you start working.</li>
  </ul>
 </div></section>
 
-<section id="metodo"><div class="wrap">
- <div class="head"><h2>A method for your day, not just a list</h2><p>You plan, develop, release and catch up with your colleagues. At any moment you know what’s done and what’s left.</p></div>
+<section id="funzioni"><div class="wrap">
+ <div class="head"><h2>Every tool solves a problem</h2></div>
 
- <article class="step"><div><b>Pickup</b><h3>Pick up where you left off</h3><p>All your open tasks are always in view, so you never lose track of one. And one look tells you how your projects are going.</p><p><kbd>Alt + U</kbd></p></div>
- <button class="shot" type="button"><img loading="lazy" src="../img/en/pickup-dettaglio-scuro.webp" width="1800" height="1190" alt="Pickup: two highlighted projects with their tasks"></button></article>
+ <article class="step"><div><b>Pickup</b><h3>Where was I?</h3><p>All your open tasks on one page, project by project.</p><p><kbd>Alt + U</kbd></p></div>
+ <button class="shot" type="button"><img loading="lazy" src="../img/en/pickup-dettaglio-scuro.webp" width="1800" height="1200" alt="Pickup: two highlighted projects with their tasks"></button></article>
 
- <article class="step"><div><b>Pipeline</b><h3>So nothing gets lost</h3><p>Software has its own life cycle. During development it’s easy to lose sight of which components you’ve built, and you risk missing something when moving from one environment to another.</p><p>Pipeline helps you follow these changes without leaving anything behind.</p><p><kbd>Alt + P</kbd></p></div>
+ <article class="step"><div><b>Pipeline</b><h3>What still needs releasing?</h3><p>Moving from one environment to another, it’s easy to lose pieces. Here you see every finished component and where it still has to go.</p><p><kbd>Alt + P</kbd></p></div>
  <button class="shot" type="button"><img loading="lazy" src="../img/en/pipeline-scuro.webp" width="1800" height="1040" alt="Pipeline: finished components split by stage"></button></article>
 
- <article class="step"><div><b>Progress</b><h3>Come prepared to every status meeting</h3><p>For each project you have its current phase and notes on what happened and what comes next. Past updates stay in the history.</p><p><kbd>Alt + S</kbd></p></div>
- <button class="shot" type="button"><img loading="lazy" src="../img/en/sal-scuro.webp" width="1800" height="1180" alt="Progress of the day: phase and notes for each project"></button></article>
+ <article class="step"><div><b>Progress</b><h3>Where do we stand?</h3><p>The phase of each project, what happened and what comes next. You walk into the meeting prepared.</p><p><kbd>Alt + S</kbd></p></div>
+ <button class="shot" type="button"><img loading="lazy" src="../img/en/sal-scuro.webp" width="1800" height="1000" alt="Progress of the day: phase and notes for each project"></button></article>
 
- <article class="step"><div><b>Learn</b><h3>A solved problem becomes a lesson</h3><p>Turn a task into a lesson and collect it in a book by subject. The link reminds you which problem it came from.</p><p><kbd>Alt + L</kbd></p></div>
- <button class="shot" type="button"><img loading="lazy" src="../img/en/learn-scuro.webp" width="1800" height="1040" alt="Lessons grouped into books by subject"></button></article>
+ <article class="step"><div><b>Books</b><h3>Didn’t I solve this already?</h3><p>Turn a solved problem into a page, and find it when it comes up again.</p><p><kbd>Alt + L</kbd></p></div>
+ <button class="shot" type="button"><img loading="lazy" src="../img/en/learn-scuro.webp" width="1800" height="1160" alt="Books: pages collected by subject, each book with its own colour"></button></article>
 </div></section>
 
 <section class="paper"><div class="wrap org">
- <div class="head"><h2>Everything has its place</h2><p>Work is organised as a hierarchy, from the customer down to the single step. That way a big project becomes a series of things you know how to tackle.</p></div>
+ <div class="head"><h2>Write it down where you need it</h2><p>Notes, dates and documents sit next to the work they belong to. You don’t lose information, and you always know where to find it.</p></div>
  <div class="box b0"><div><strong>Vault</strong><span>All your work</span></div>
  <div class="box b1"><div><strong>Account</strong><span>The customer</span></div>
   <div class="box b2"><div><strong>Project</strong><span>One of their projects</span></div>
@@ -88,13 +91,18 @@ try{if(localStorage.getItem('tema')==='chiaro')document.documentElement.dataset.
  </div></div></div></div>
 </div></section>
 
-<section id="funzioni"><div class="wrap">
- <div class="head"><h2>What you need around your work</h2></div>
+<section><div class="wrap">
+ <div class="head"><h2>Hours, deadlines and notes</h2></div>
  <div class="trio">
-  <figure><button class="shot" type="button"><img loading="lazy" src="../img/en/time-scuro.webp" width="1800" height="1120" alt="Time: hours logged in the month, coloured by customer"></button><figcaption><h3>Time</h3><p>Start a timer on what you’re doing. Then see how many hours each project took, by day, week, month or year.</p></figcaption></figure>
-  <figure><button class="shot" type="button"><img loading="lazy" src="../img/en/calendar-scuro.webp" width="1800" height="1280" alt="Calendar: the month’s deadlines and tasks"></button><figcaption><h3>Calendar</h3><p>Deadlines and planned tasks. See right away what’s coming in the next few days.</p></figcaption></figure>
-  <figure><button class="shot" type="button"><img loading="lazy" src="../img/en/notes-scuro.webp" width="1800" height="1280" alt="A note with a link to a task, a code block and a checklist"></button><figcaption><h3>Notes</h3><p>Press <kbd>Alt + N</kbd> and write. There’s always a page ready for a quick note, so you don’t miss anything. You can also add code, checklists and links to your projects.</p></figcaption></figure>
+  <figure><button class="shot" type="button"><img loading="lazy" src="../img/en/time-scuro.webp" width="1800" height="1240" alt="Time: donut chart of the month’s hours split by project"></button><figcaption><b>Time</b><h3>How long did it take?</h3><p>Start a timer and the chart shows where your hours went. You can export the report as CSV or PDF.</p></figcaption></figure>
+  <figure><button class="shot" type="button"><img loading="lazy" src="../img/en/calendar-scuro.webp" width="1800" height="1280" alt="Calendar: the month’s deadlines and tasks"></button><figcaption><b>Calendar</b><h3>What’s due this week?</h3><p>Deadlines and planned tasks, day by day.</p></figcaption></figure>
+  <figure><button class="shot" type="button"><img loading="lazy" src="../img/en/notes-scuro.webp" width="1800" height="1280" alt="A note with a link to a task, a code block and a checklist"></button><figcaption><b>Notes</b><h3>Where do I write this down?</h3><p>Press <kbd>Alt + N</kbd> and write. With code, checklists and links to your projects.</p></figcaption></figure>
  </div>
+</div></section>
+
+<section class="paper"><div class="wrap org light">
+ <p class="mega" aria-hidden="true">3 MB</p>
+ <div class="head"><h2>Light for real</h2><p>Just over 3 MB to download. It opens right away and has only what you need.</p></div>
 </div></section>
 
 <section><div class="wrap why">
@@ -105,13 +113,10 @@ try{if(localStorage.getItem('tema')==='chiaro')document.documentElement.dataset.
  <p>I use it every day, and I’ll keep updating it, taking care of the details and letting it evolve.</p>
 </div></section>
 
-<section class="get" id="scarica"><div class="wrap org">
- <div class="head"><h2>Try Twice</h2><p>It’s free. You need 64-bit Windows. On first launch you’ll find sample data and a short guided tour. The app is in English and Italian: choose the language in the settings.</p>
+<section class="get" id="scarica"><div class="wrap">
+ <h2>Free, and it will stay free</h2><p>For 64-bit Windows, in English and Italian.</p>
  <a class="btn" data-download href="https://github.com/federicomosca/twice/releases/latest">Download for Windows</a>
- <p>Code, versions and news are on <a href="https://github.com/federicomosca/twice">GitHub</a>.</p></div>
- <div class="warn"><h3>Windows may show a warning</h3><p>The installer doesn’t have a paid digital signature yet, so Windows may show “Windows protected your PC”. If you downloaded it from here:</p>
- <ol><li>click “More info”;</li><li>check that the file name starts with TWICE;</li><li>click “Run anyway”.</li></ol>
- <p>On a work PC the installation may be blocked: in that case, ask whoever manages it.</p></div>
+ <p>The code is open: find it on <a href="https://github.com/federicomosca/twice">GitHub</a>.</p>
 </div></section>
 </main>
 
