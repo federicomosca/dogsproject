@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <!-- ?v= cambia a ogni pubblicazione: senza, chi ha già visitato la pagina vede stile, script e immagini vecchi con testi nuovi -->
-<link rel="stylesheet" href="style.css?v=4603342d">
+<link rel="stylesheet" href="style.css?v=4f477ac6">
 <script>
 // La pagina si apre scura; se il visitatore ha scelto il tema chiaro, lo ritrova
 try{if(localStorage.getItem('tema')==='chiaro')document.documentElement.dataset.theme='light'}catch{}
@@ -30,14 +30,13 @@ try{if(localStorage.getItem('tema')==='chiaro')document.documentElement.dataset.
   </nav>
   <div class="intro">
    <h1>Twice</h1>
-   <p class="slogan">Pensa due volte, lavora una volta sola</p>
    <p>L’app essenziale per chi lavora nell’IT. Pianifichi, segni tutto dove ti serve e non perdi niente per strada.</p>
    <div class="acts"><a class="btn" data-download href="https://github.com/federicomosca/twice/releases/latest">Scarica per Windows</a><a class="btn line" href="https://github.com/federicomosca/twice">Guarda su GitHub</a></div>
    <p class="fine">Gratuita, e lo resterà. Nessun account, nessun agent in-app.</p>
   </div>
   <div class="hero">
    <div class="seg" role="group" aria-label="Tema"><button type="button" id="chiaro" aria-pressed="false">Chiaro</button><button type="button" id="scuro" aria-pressed="true">Scuro</button></div>
-   <button class="shot" type="button"><img id="heroimg" src="img/pickup-scuro.webp?v=4603342d" width="2560" height="1600" alt="La pagina Riprendi di Twice: le attività aperte, raggruppate per progetto e cliente"></button>
+   <button class="shot" type="button"><img id="heroimg" src="img/pickup-scuro.webp?v=4f477ac6" width="2560" height="1600" alt="La pagina Riprendi di Twice: le attività aperte, raggruppate per progetto e cliente"></button>
   </div>
  </div>
 </header>
@@ -51,7 +50,7 @@ try{if(localStorage.getItem('tema')==='chiaro')document.documentElement.dataset.
 <section id="console"><div class="wrap console">
  <div><h2>Tutto a portata di mano</h2><p>Una console di bottoni e le scorciatoie da tastiera: qualsiasi pagina ti serva, ci arrivi subito. Provala.</p>
   <div class="keys" role="group" aria-label="Console di Twice"><button type="button" data-go="time" aria-pressed="false"><span>Tempo</span><kbd>Alt + T</kbd></button><button type="button" data-go="pipeline" aria-pressed="false"><span>Ciclo di vita</span><kbd>Alt + P</kbd></button><button type="button" data-go="calendar" aria-pressed="false"><span>Calendario</span><kbd>Alt + D</kbd></button><button type="button" data-go="learn" aria-pressed="false"><span>Libri</span><kbd>Alt + L</kbd></button><button type="button" data-go="sal" aria-pressed="false"><span>SAL</span><kbd>Alt + S</kbd></button><button type="button" data-go="notes" aria-pressed="false"><span>Note</span><kbd>Alt + N</kbd></button><button type="button" data-go="accounts" aria-pressed="false"><span>Account</span></button><button type="button" data-go="projects" aria-pressed="false"><span>Progetti</span></button><button type="button" data-go="pickup" aria-pressed="true"><span>Riprendi</span><kbd>Alt + U</kbd></button></div></div>
- <div class="stage"><button class="shot" type="button"><img id="pagina" loading="lazy" src="img/console/pickup-scuro.webp?v=4603342d" width="1600" height="1000" alt="La pagina Riprendi di Twice" data-alt="La pagina {} di Twice"></button><div class="hot" aria-hidden="true"><button type="button" data-go="time" tabindex="-1" title="Tempo"></button><button type="button" data-go="pipeline" tabindex="-1" title="Ciclo di vita"></button><button type="button" data-go="calendar" tabindex="-1" title="Calendario"></button><button type="button" data-go="learn" tabindex="-1" title="Libri"></button><button type="button" data-go="sal" tabindex="-1" title="SAL"></button><button type="button" data-go="notes" tabindex="-1" title="Note"></button><button type="button" data-go="accounts" tabindex="-1" title="Account"></button><button type="button" data-go="projects" tabindex="-1" title="Progetti"></button><button type="button" data-go="pickup" tabindex="-1" title="Riprendi"></button></div></div>
+ <div class="stage"><button class="shot" type="button"><img id="pagina" loading="lazy" src="img/console/pickup-scuro.webp?v=4f477ac6" width="1600" height="1000" alt="La pagina Riprendi di Twice" data-alt="La pagina {} di Twice"></button><div class="hot" aria-hidden="true"><button type="button" data-go="time" tabindex="-1" title="Tempo"></button><button type="button" data-go="pipeline" tabindex="-1" title="Ciclo di vita"></button><button type="button" data-go="calendar" tabindex="-1" title="Calendario"></button><button type="button" data-go="learn" tabindex="-1" title="Libri"></button><button type="button" data-go="sal" tabindex="-1" title="SAL"></button><button type="button" data-go="notes" tabindex="-1" title="Note"></button><button type="button" data-go="accounts" tabindex="-1" title="Account"></button><button type="button" data-go="projects" tabindex="-1" title="Progetti"></button><button type="button" data-go="pickup" tabindex="-1" title="Riprendi"></button></div></div>
 </div></section>
 
 <section class="data" id="dati"><div class="wrap">
@@ -73,16 +72,16 @@ try{if(localStorage.getItem('tema')==='chiaro')document.documentElement.dataset.
  <div class="head"><h2>Ogni strumento risolve un problema</h2></div>
 
  <article class="step"><div><b>Riprendi</b><h3>Dove ero rimasto?</h3><p>Tutte le attività aperte in una pagina, progetto per progetto.</p><p><kbd>Alt + U</kbd></p></div>
- <button class="shot" type="button"><img loading="lazy" src="img/pickup-dettaglio-scuro.webp?v=4603342d" width="1800" height="1200" alt="Riprendi: due progetti in evidenza con le loro attività"></button></article>
+ <button class="shot" type="button"><img loading="lazy" src="img/pickup-dettaglio-scuro.webp?v=4f477ac6" width="1800" height="1200" alt="Riprendi: due progetti in evidenza con le loro attività"></button></article>
 
  <article class="step"><div><b>Ciclo di vita</b><h3>Cosa manca da rilasciare?</h3><p>Passando da un ambiente all’altro è facile perdere pezzi. Qui vedi ogni componente finito e dove deve ancora arrivare.</p><p><kbd>Alt + P</kbd></p></div>
- <button class="shot" type="button"><img loading="lazy" src="img/pipeline-scuro.webp?v=4603342d" width="1800" height="1040" alt="Ciclo di vita: componenti finiti divisi tra Sviluppo e Collaudo"></button></article>
+ <button class="shot" type="button"><img loading="lazy" src="img/pipeline-scuro.webp?v=4f477ac6" width="1800" height="1040" alt="Ciclo di vita: componenti finiti divisi tra Sviluppo e Collaudo"></button></article>
 
  <article class="step"><div><b>SAL</b><h3>A che punto siamo?</h3><p>La fase di ogni progetto, cosa è successo e cosa viene dopo. Alla riunione arrivi preparato.</p><p><kbd>Alt + S</kbd></p></div>
- <button class="shot" type="button"><img loading="lazy" src="img/sal-scuro.webp?v=4603342d" width="1800" height="1000" alt="SAL del giorno: fase e note per ogni progetto"></button></article>
+ <button class="shot" type="button"><img loading="lazy" src="img/sal-scuro.webp?v=4f477ac6" width="1800" height="1000" alt="SAL del giorno: fase e note per ogni progetto"></button></article>
 
  <article class="step"><div><b>Libri</b><h3>Ma questo non l’avevo già risolto?</h3><p>Trasformi un problema risolto in una pagina, e la ritrovi quando ti ricapita.</p><p><kbd>Alt + L</kbd></p></div>
- <button class="shot" type="button"><img loading="lazy" src="img/learn-scuro.webp?v=4603342d" width="1800" height="1160" alt="Libri: pagine raccolte per argomento, ogni libro con il suo colore"></button></article>
+ <button class="shot" type="button"><img loading="lazy" src="img/learn-scuro.webp?v=4f477ac6" width="1800" height="1160" alt="Libri: pagine raccolte per argomento, ogni libro con il suo colore"></button></article>
 </div></section>
 
 <section class="paper"><div class="wrap org">
@@ -98,9 +97,9 @@ try{if(localStorage.getItem('tema')==='chiaro')document.documentElement.dataset.
 <section><div class="wrap">
  <div class="head"><h2>Ore, scadenze e appunti</h2></div>
  <div class="trio">
-  <figure><button class="shot" type="button"><img loading="lazy" src="img/time-scuro.webp?v=4603342d" width="1800" height="1240" alt="Tempo: grafico ad anello con le ore del mese divise per progetto"></button><figcaption><b>Tempo</b><h3>Quanto ci ho messo?</h3><p>Avvii un timer e il grafico ti mostra dove sono andate le ore. Il report si esporta in CSV o PDF.</p></figcaption></figure>
-  <figure><button class="shot" type="button"><img loading="lazy" src="img/calendar-scuro.webp?v=4603342d" width="1800" height="1280" alt="Calendario: scadenze e attività del mese"></button><figcaption><b>Calendario</b><h3>Cosa scade questa settimana?</h3><p>Scadenze e attività pianificate, giorno per giorno.</p></figcaption></figure>
-  <figure><button class="shot" type="button"><img loading="lazy" src="img/notes-scuro.webp?v=4603342d" width="1800" height="1280" alt="Una nota con un link a un’attività, un blocco di codice e una lista da spuntare"></button><figcaption><b>Note</b><h3>Dove me lo segno?</h3><p>Premi <kbd>Alt + N</kbd> e scrivi. Con codice, liste da spuntare e link ai tuoi progetti.</p></figcaption></figure>
+  <figure><button class="shot" type="button"><img loading="lazy" src="img/time-scuro.webp?v=4f477ac6" width="1800" height="1240" alt="Tempo: grafico ad anello con le ore del mese divise per progetto"></button><figcaption><b>Tempo</b><h3>Quanto ci ho messo?</h3><p>Avvii un timer e il grafico ti mostra dove sono andate le ore. Il report si esporta in CSV o PDF.</p></figcaption></figure>
+  <figure><button class="shot" type="button"><img loading="lazy" src="img/calendar-scuro.webp?v=4f477ac6" width="1800" height="1280" alt="Calendario: scadenze e attività del mese"></button><figcaption><b>Calendario</b><h3>Cosa scade questa settimana?</h3><p>Scadenze e attività pianificate, giorno per giorno.</p></figcaption></figure>
+  <figure><button class="shot" type="button"><img loading="lazy" src="img/notes-scuro.webp?v=4f477ac6" width="1800" height="1280" alt="Una nota con un link a un’attività, un blocco di codice e una lista da spuntare"></button><figcaption><b>Note</b><h3>Dove me lo segno?</h3><p>Premi <kbd>Alt + N</kbd> e scrivi. Con codice, liste da spuntare e link ai tuoi progetti.</p></figcaption></figure>
  </div>
 </div></section>
 
@@ -128,6 +127,6 @@ try{if(localStorage.getItem('tema')==='chiaro')document.documentElement.dataset.
 
 <dialog id="zoom" aria-label="Schermata ingrandita"><button type="button">Chiudi</button><div class="scroll"><img alt=""></div></dialog>
 
-<script src="page.js?v=4603342d"></script>
+<script src="page.js?v=4f477ac6"></script>
 </body>
 </html>
