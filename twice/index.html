@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Twice per Windows</title>
-<meta name="claude:search" content="Pagina di presentazione di Twice, app gratuita e open source per Windows che aiuta chi lavora nell'IT a pianificare e gestire i propri progetti. Mostra il metodo, le funzioni con schermate, dove stanno i dati e come scaricarla. Sfondo verde scuro con cerchi concentrici.">
-<meta name="description" content="Twice è l'app gratuita e open source per chi lavora nell'IT e vuole gestire i propri progetti partendo da un piano. I dati restano sul tuo PC.">
+<meta name="claude:search" content="Pagina di presentazione di Twice, app gratuita e open source per Windows che aiuta chi lavora nell'IT a pianificare e gestire i propri progetti. È local-first e non ha agent AI al suo interno. Mostra il metodo, le funzioni con schermate e come scaricarla. Sfondo verde scuro con cerchi concentrici.">
+<meta name="description" content="Twice è l'app gratuita e open source per chi lavora nell'IT e vuole gestire i propri progetti partendo da un piano. Local-first, senza agent in-app: i dati restano sul tuo PC.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,6 +37,8 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .intro p{max-width:62ch;font-size:19px;color:#d9ebe2}
 .btn{display:inline-flex;align-items:center;min-height:52px;padding:10px 26px;border-radius:12px;background:var(--mint);color:#0b2c1f;font-weight:600;text-decoration:none}
 .btn:hover{background:#fff}
+.acts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.btn.line{background:none;color:#fff;box-shadow:inset 0 0 0 2px #ffffff80}.btn.line:hover{background:#ffffff1f}
 .intro .fine{font-size:15px;color:#b9d3c7}
 .hero{margin:36px auto 0;width:min(1080px,100%)}
 .hero .shot{border-radius:16px 16px 0 0}
@@ -73,10 +75,12 @@ kbd{font:600 15px Inter,sans-serif;background:var(--paper);border:1px solid #cdd
 figcaption{display:grid;gap:8px;color:var(--soft)}figcaption h3{color:var(--ink)}
 
 .data{background:var(--deep);color:#fff}
-.data .org{align-items:start}
-.data .head p{color:#d9ebe2}
-.data ul{list-style:none;padding:0;border-top:1px solid #ffffff40}
-.data li{padding:18px 0;border-bottom:1px solid #ffffff40;color:#d9ebe2}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-block:clamp(28px,4vw,48px)}
+.duo div{background:var(--deep2);border-radius:20px;padding:clamp(22px,3vw,36px);display:grid;gap:12px;align-content:start}
+.duo h3{font-size:clamp(24px,2.6vw,32px);line-height:1.15;letter-spacing:-.02em;color:var(--mint)}
+.duo p{color:#d9ebe2;font-size:18px}
+.data ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
+.data li{padding:18px 0;border-top:1px solid #ffffff40;color:#d9ebe2}
 .data li strong{display:block;color:#fff;font-size:19px}
 
 .why{display:grid;gap:18px;font-size:19px}.why>*{max-width:46rem}
@@ -100,10 +104,11 @@ dialog button{position:fixed;right:16px;top:14px;min-height:44px;padding:4px 18p
  .step,.step:nth-of-type(even),.org{grid-template-columns:minmax(0,1fr)}
  .step:nth-of-type(even)>div{order:0}
  .trio{grid-template-columns:minmax(0,1fr);gap:44px}
+ .duo,.data ul{grid-template-columns:minmax(0,1fr)}
  dialog img{width:900px;max-width:none}
 }
 @media(max-width:560px){
- nav a:not(.logo){display:none}
+ nav a:not(.logo,.gh){display:none}
  .b4{grid-template-columns:minmax(0,1fr)}
  .box{padding:16px}
 }
@@ -116,17 +121,17 @@ dialog button{position:fixed;right:16px;top:14px;min-height:44px;padding:4px 18p
  <div class="wrap">
   <nav aria-label="Principale">
    <a class="logo" href="#"><img src="favicon.svg" alt="" width="30" height="30">Twice</a>
-   <a href="#metodo">Metodo</a><a href="#dati">I tuoi dati</a><a href="#funzioni">Funzioni</a>
+   <a href="#dati">I tuoi dati</a><a href="#metodo">Metodo</a><a href="#funzioni">Funzioni</a><a class="gh" href="https://github.com/federicomosca/twice">GitHub</a>
   </nav>
   <div class="intro">
    <h1>Sai sempre da dove riprendere</h1>
-   <p>Twice è l’app per chi lavora nell’IT e vuole gestire i propri progetti con un piano chiaro. Tutto resta sul tuo PC, sotto il tuo controllo.</p>
-   <a class="btn" data-download href="https://github.com/federicomosca/twice/releases/latest">Scarica per Windows</a>
-   <p class="fine">Gratuita e open source. Non serve un account.</p>
+   <p>Twice è l’app per chi lavora nell’IT e vuole gestire i propri progetti con un piano chiaro. È local-first: tutto resta sul tuo PC, sotto il tuo controllo.</p>
+   <div class="acts"><a class="btn" data-download href="https://github.com/federicomosca/twice/releases/latest">Scarica per Windows</a><a class="btn line" href="https://github.com/federicomosca/twice">Guarda su GitHub</a></div>
+   <p class="fine">Gratuita e open source. Nessun account, nessun agent in-app.</p>
   </div>
   <div class="hero">
    <div class="seg" role="group" aria-label="Tema dell’app"><button type="button" id="chiaro" aria-pressed="true">Chiaro</button><button type="button" id="scuro" aria-pressed="false">Scuro</button></div>
-   <button class="shot" type="button"><img id="heroimg" src="img/pickup.webp" width="2560" height="1600" alt="La pagina Pickup di Twice: le attività aperte, raggruppate per progetto e cliente"></button>
+   <button class="shot" type="button"><img id="heroimg" src="img/pickup.webp" width="2560" height="1600" alt="La pagina Riprendi di Twice: le attività aperte, raggruppate per progetto e cliente"></button>
   </div>
  </div>
 </header>
@@ -137,32 +142,36 @@ dialog button{position:fixed;right:16px;top:14px;min-height:44px;padding:4px 18p
  <div class="why"><p>La fretta di iniziare si paga dopo, quando scopri che una parte andava pensata meglio e certi errori si potevano evitare.</p><p>Twice nasce per questo: dedicare più tempo all’analisi, e poi lavorare seguendo un piano.</p></div>
 </div></section>
 
+<section class="data" id="dati"><div class="wrap">
+ <h2>Local-first, senza agent in-app</h2>
+ <div class="duo">
+  <div><h3>I tuoi dati restano sul tuo PC</h3><p>Twice gira sul tuo computer e salva tutto lì. Niente cloud, meno rischi di fughe di dati e controllo totale su quello che scrivi. Funziona anche senza internet.</p></div>
+  <div><h3>Nessuna AI legge il tuo lavoro</h3><p>Dentro Twice non c’è nessun agent. Le tue note e le informazioni dei tuoi clienti non vengono inviate a nessun modello.</p></div>
+ </div>
+ <ul>
+  <li><strong>Nessuna registrazione</strong>Non lasci email né dati personali.</li>
+  <li><strong>Nessuna connessione nascosta</strong>Twice cerca aggiornamenti solo se lo chiedi tu.</li>
+  <li><strong>Cifratura con password</strong>Proteggi il vault con una password. Può anche bloccarsi da solo quando ti allontani.</li>
+  <li><strong>Backup automatico</strong>Scegli tu la cartella e se farlo ogni giorno o ogni settimana.</li>
+  <li><strong>Esporta e importa</strong>Per passare a un altro PC porti con te un file.</li>
+  <li><strong>Leggera e veloce</strong>Pesa poco più di 3 MB. Si apre subito e inizi a lavorare.</li>
+ </ul>
+</div></section>
+
 <section id="metodo"><div class="wrap">
  <div class="head"><h2>Un metodo per la giornata, non solo una lista</h2><p>Pianifichi, sviluppi, rilasci e fai il punto con i colleghi. In ogni momento sai cosa è fatto e cosa manca.</p></div>
 
- <article class="step"><div><b>Pickup</b><h3>Riprendi da dove avevi lasciato</h3><p>Hai sempre sott’occhio tutte le attività da fare, così non ne perdi di vista nessuna. E con uno sguardo capisci come stanno andando i progetti.</p><p><kbd>Alt + P</kbd></p></div>
- <button class="shot" type="button"><img loading="lazy" src="img/pickup-dettaglio.webp" width="1800" height="1190" alt="Pickup: due progetti in evidenza con le loro attività"></button></article>
+ <article class="step"><div><b>Riprendi (Pickup)</b><h3>Riprendi da dove avevi lasciato</h3><p>Hai sempre sott’occhio tutte le attività da fare, così non ne perdi di vista nessuna. E con uno sguardo capisci come stanno andando i progetti.</p><p><kbd>Alt + U</kbd></p></div>
+ <button class="shot" type="button"><img loading="lazy" src="img/pickup-dettaglio.webp" width="1800" height="1190" alt="Riprendi: due progetti in evidenza con le loro attività"></button></article>
 
- <article class="step"><div><b>Pipeline</b><h3>Per non perdere pezzi</h3><p>Un software ha il suo ciclo di vita. Durante gli sviluppi è facile perdere di vista quali componenti hai costruito e rischi di perderti qualcosa nel passaggio da un ambiente a un altro.</p><p>Pipeline ti aiuta a seguire queste trasformazioni senza lasciare niente indietro.</p></div>
- <button class="shot" type="button"><img loading="lazy" src="img/pipeline.webp" width="1800" height="1040" alt="Pipeline: componenti finiti divisi tra Sviluppo e Collaudo"></button></article>
+ <article class="step"><div><b>Ciclo di vita (Pipeline)</b><h3>Per non perdere pezzi</h3><p>Un software ha il suo ciclo di vita. Durante gli sviluppi è facile perdere di vista quali componenti hai costruito e rischi di perderti qualcosa nel passaggio da un ambiente a un altro.</p><p>Pipeline ti aiuta a seguire queste trasformazioni senza lasciare niente indietro.</p><p><kbd>Alt + P</kbd></p></div>
+ <button class="shot" type="button"><img loading="lazy" src="img/pipeline.webp" width="1800" height="1040" alt="Ciclo di vita: componenti finiti divisi tra Sviluppo e Collaudo"></button></article>
 
  <article class="step"><div><b>SAL</b><h3>Arrivi preparato al punto della situazione</h3><p>Per ogni progetto hai la fase in cui si trova e le note su cosa è successo e cosa viene dopo. I SAL passati restano nello storico.</p><p><kbd>Alt + S</kbd></p></div>
  <button class="shot" type="button"><img loading="lazy" src="img/sal.webp" width="1800" height="1180" alt="SAL del giorno: fase e note per ogni progetto"></button></article>
 
- <article class="step"><div><b>Learn</b><h3>Un problema risolto diventa una lezione</h3><p>Trasformi un’attività in una lezione e la raccogli in un libro per argomento. Il collegamento ti ricorda da quale problema è nata.</p><p><kbd>Alt + L</kbd></p></div>
- <button class="shot" type="button"><img loading="lazy" src="img/learn.webp" width="1800" height="1040" alt="Learn: lezioni raggruppate in libri per argomento"></button></article>
-</div></section>
-
-<section class="data" id="dati"><div class="wrap org">
- <div class="head"><h2>I tuoi dati restano sul tuo PC</h2><p>Twice gira sul tuo computer. È una scelta precisa: niente cloud, meno rischi di fughe di dati e controllo totale su quello che scrivi.</p></div>
- <ul>
-  <li><strong>Nessuna registrazione</strong>Non lasci email né dati personali.</li>
-  <li><strong>Nessuna connessione nascosta</strong>Twice si collega a internet solo per cercare aggiornamenti, e solo se lo chiedi tu.</li>
-  <li><strong>Leggera e veloce</strong>Pesa meno di 3 MB. Si apre subito e inizi a lavorare.</li>
-  <li><strong>Cifratura con password</strong>Proteggi l’archivio con una password: senza, non si apre.</li>
-  <li><strong>Backup automatico</strong>Scegli tu la cartella e se farlo ogni giorno o ogni settimana.</li>
-  <li><strong>Esporta e importa</strong>Per passare a un altro PC porti con te un file.</li>
- </ul>
+ <article class="step"><div><b>Lezioni (Learn)</b><h3>Un problema risolto diventa una lezione</h3><p>Trasformi un’attività in una lezione e la raccogli in un libro per argomento. Il collegamento ti ricorda da quale problema è nata.</p><p><kbd>Alt + L</kbd></p></div>
+ <button class="shot" type="button"><img loading="lazy" src="img/learn.webp" width="1800" height="1040" alt="Lezioni raggruppate in libri per argomento"></button></article>
 </div></section>
 
 <section class="paper"><div class="wrap org">
@@ -170,7 +179,7 @@ dialog button{position:fixed;right:16px;top:14px;min-height:44px;padding:4px 18p
  <div class="box b0"><div><strong>Vault</strong><span>Tutto il tuo lavoro</span></div>
  <div class="box b1"><div><strong>Account</strong><span>Il cliente</span></div>
   <div class="box b2"><div><strong>Project</strong><span>Un suo progetto</span></div>
-   <div class="box b3"><div><strong>Tema</strong><span>Un problema da risolvere o qualcosa da sviluppare</span></div>
+   <div class="box b3"><div><strong>Topic</strong><span>Un problema da risolvere o qualcosa da sviluppare</span></div>
     <div class="b4"><div><strong>Item</strong><span>Il primo passo</span></div><div><strong>Item</strong><span>Il passo dopo</span></div><div><strong>Item</strong><span>L’ultimo passo</span></div></div>
  </div></div></div></div>
 </div></section>
@@ -178,9 +187,9 @@ dialog button{position:fixed;right:16px;top:14px;min-height:44px;padding:4px 18p
 <section id="funzioni"><div class="wrap">
  <div class="head"><h2>Quello che ti serve intorno al lavoro</h2></div>
  <div class="trio">
-  <figure><button class="shot" type="button"><img loading="lazy" src="img/time.webp" width="1800" height="1120" alt="Time: ore registrate nel mese, colorate per cliente"></button><figcaption><h3>Tempo</h3><p>Avvia un timer su quello che stai facendo. Poi vedi quante ore è costato ogni progetto, per giorno, settimana, mese o anno.</p></figcaption></figure>
-  <figure><button class="shot" type="button"><img loading="lazy" src="img/calendar.webp" width="1800" height="1280" alt="Calendar: scadenze e attività del mese"></button><figcaption><h3>Calendario</h3><p>Scadenze e attività pianificate. Vedi subito cosa ti aspetta nei prossimi giorni.</p></figcaption></figure>
-  <figure><button class="shot" type="button"><img loading="lazy" src="img/notes.webp" width="1800" height="1280" alt="Notes: spazio per scrivere e note recenti"></button><figcaption><h3>Note</h3><p>Premi <kbd>Alt + N</kbd> e scrivi. Hai sempre una pagina pronta per un appunto al volo, così non ti perdi niente.</p></figcaption></figure>
+  <figure><button class="shot" type="button"><img loading="lazy" src="img/time.webp" width="1800" height="1120" alt="Tempo: ore registrate nel mese, colorate per cliente"></button><figcaption><h3>Tempo</h3><p>Avvia un timer su quello che stai facendo. Poi vedi quante ore è costato ogni progetto, per giorno, settimana, mese o anno.</p></figcaption></figure>
+  <figure><button class="shot" type="button"><img loading="lazy" src="img/calendar.webp" width="1800" height="1280" alt="Calendario: scadenze e attività del mese"></button><figcaption><h3>Calendario</h3><p>Scadenze e attività pianificate. Vedi subito cosa ti aspetta nei prossimi giorni.</p></figcaption></figure>
+  <figure><button class="shot" type="button"><img loading="lazy" src="img/notes.webp" width="1800" height="1280" alt="Una nota con un link a un’attività, un blocco di codice e una lista da spuntare"></button><figcaption><h3>Note</h3><p>Premi <kbd>Alt + N</kbd> e scrivi. Hai sempre una pagina pronta per un appunto al volo, così non ti perdi niente. Dentro ci metti anche codice, liste da spuntare e link ai tuoi progetti.</p></figcaption></figure>
  </div>
 </div></section>
 
@@ -193,8 +202,9 @@ dialog button{position:fixed;right:16px;top:14px;min-height:44px;padding:4px 18p
 </div></section>
 
 <section class="get" id="scarica"><div class="wrap org">
- <div class="head"><h2>Prova Twice</h2><p>È gratuita. Serve Windows a 64 bit. Al primo avvio trovi dati di esempio e una breve visita guidata.</p>
- <a class="btn" data-download href="https://github.com/federicomosca/twice/releases/latest">Scarica per Windows</a></div>
+ <div class="head"><h2>Prova Twice</h2><p>È gratuita. Serve Windows a 64 bit. Al primo avvio trovi dati di esempio e una breve visita guidata. L’app è in inglese e in italiano: scegli la lingua nelle impostazioni.</p>
+ <a class="btn" data-download href="https://github.com/federicomosca/twice/releases/latest">Scarica per Windows</a>
+ <p>Codice, versioni e novità sono su <a href="https://github.com/federicomosca/twice">GitHub</a>.</p></div>
  <div class="warn"><h3>Windows potrebbe avvisarti</h3><p>L’installer non ha ancora una firma digitale a pagamento, quindi Windows può mostrare “PC protetto da Windows”. Se l’hai scaricato da qui:</p>
  <ol><li>premi “Ulteriori informazioni”;</li><li>controlla che il nome del file inizi con TWICE;</li><li>premi “Esegui comunque”.</li></ol>
  <p>Su un PC aziendale l’installazione può essere bloccata: in quel caso chiedi a chi lo gestisce.</p></div>
@@ -220,7 +230,7 @@ dialog button{position:fixed;right:16px;top:14px;min-height:44px;padding:4px 18p
  // Il pulsante punta all'installer dell'ultima versione; se GitHub non risponde resta il link alla pagina delle versioni
  fetch('https://api.github.com/repos/federicomosca/twice/releases/latest').then(r=>r.ok?r.json():Promise.reject()).then(rel=>{
   const f=(rel.assets||[]).find(a=>/_x64-setup\.exe$/i.test(a.name));
-  if(f)all('[data-download]').forEach(a=>{a.href=f.browser_download_url;a.textContent='Scarica per Windows, '+rel.tag_name});
+  if(f)all('[data-download]').forEach(a=>{a.href=f.browser_download_url});
  }).catch(()=>{});
 }
 </script>
