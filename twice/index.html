@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Twice per Windows</title>
-<meta name="claude:search" content="Pagina di presentazione di Twice, app gratuita e open source per Windows che aiuta chi lavora nell'IT a pianificare e gestire i propri progetti. È local-first e non ha agent AI al suo interno. Mostra il metodo, le funzioni con schermate e come scaricarla. Sfondo verde scuro con cerchi concentrici.">
-<meta name="description" content="Twice è l'app gratuita e open source per chi lavora nell'IT e vuole gestire i propri progetti partendo da un piano. Local-first, senza agent in-app: i dati restano sul tuo PC.">
+<meta name="claude:search" content="Pagina di presentazione di Twice, app gratuita e open source per Windows per pianificare e gestire i progetti IT. Leggera, local-first, senza agent AI. Con una console interattiva da provare e le schermate delle funzioni. Sfondo verde scuro con cerchi concentrici.">
+<meta name="description" content="Twice è l’app essenziale e gratuita per chi lavora nell’IT: pianifichi, segni tutto dove ti serve e non perdi niente. Leggera, local-first, senza agent in-app.">
 <link rel="alternate" hreflang="it" href="https://www.dogsproject.it/twice/">
 <link rel="alternate" hreflang="en" href="https://www.dogsproject.it/twice/en/">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -24,14 +24,14 @@ try{if(localStorage.getItem('tema')==='chiaro')document.documentElement.dataset.
  <div class="wrap">
   <nav aria-label="Principale">
    <a class="logo" href="#"><img src="favicon.svg" alt="" width="30" height="30">Twice</a>
-   <a href="#dati">I tuoi dati</a><a href="#metodo">Metodo</a><a href="#funzioni">Funzioni</a><a class="gh" href="https://github.com/federicomosca/twice">GitHub</a>
+   <a href="#console">Console</a><a href="#dati">I tuoi dati</a><a href="#funzioni">Funzioni</a><a class="gh" href="https://github.com/federicomosca/twice">GitHub</a>
    <div class="flags" role="group" aria-label="Lingua"><a href="./" lang="it" hreflang="it" aria-label="Italiano" title="Italiano" aria-current="page"><svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#fff" d="M0 0h30v20H0z"/><path fill="#009246" d="M0 0h10v20H0z"/><path fill="#ce2b37" d="M20 0h10v20H20z"/></svg></a><a href="en/" lang="en" hreflang="en" aria-label="English" title="English"><svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 30 20M30 0 0 20"/><path stroke="#c8102e" stroke-width="1.6" d="m0 0 30 20M30 0 0 20"/><path stroke="#fff" stroke-width="6.6" d="M15 0v20M0 10h30"/><path stroke="#c8102e" stroke-width="4" d="M15 0v20M0 10h30"/></svg></a></div>
   </nav>
   <div class="intro">
-   <h1>Sai sempre da dove riprendere</h1>
-   <p>Twice è l’app per chi lavora nell’IT e vuole gestire i propri progetti con un piano chiaro. È local-first: tutto resta sul tuo PC, sotto il tuo controllo.</p>
+   <h1>Pensa due volte, lavora una volta sola</h1>
+   <p>Twice è l’app essenziale per chi lavora nell’IT. Pianifichi, segni tutto dove ti serve e non perdi niente per strada.</p>
    <div class="acts"><a class="btn" data-download href="https://github.com/federicomosca/twice/releases/latest">Scarica per Windows</a><a class="btn line" href="https://github.com/federicomosca/twice">Guarda su GitHub</a></div>
-   <p class="fine">Gratuita e open source. Nessun account, nessun agent in-app.</p>
+   <p class="fine">Gratuita, e lo resterà. Nessun account, nessun agent in-app.</p>
   </div>
   <div class="hero">
    <div class="seg" role="group" aria-label="Tema"><button type="button" id="chiaro" aria-pressed="false">Chiaro</button><button type="button" id="scuro" aria-pressed="true">Scuro</button></div>
@@ -43,43 +43,46 @@ try{if(localStorage.getItem('tema')==='chiaro')document.documentElement.dataset.
 <main>
 <section class="paper"><div class="wrap org">
  <h2>Prima il piano, poi il codice</h2>
- <div class="why"><p>La fretta di iniziare si paga dopo, quando scopri che una parte andava pensata meglio e certi errori si potevano evitare.</p><p>Twice nasce per questo: dedicare più tempo all’analisi, e poi lavorare seguendo un piano.</p></div>
+ <div class="why"><p>La fretta di iniziare si paga dopo. Twice ti aiuta a pensarci prima, e poi a lavorare seguendo un piano.</p></div>
+</div></section>
+
+<section id="console"><div class="wrap console">
+ <div><h2>Tutto a portata di mano</h2><p>Una console di bottoni e le scorciatoie da tastiera: qualsiasi pagina ti serva, ci arrivi subito. Provala.</p>
+  <div class="keys" role="group" aria-label="Console di Twice"><button type="button" data-go="time" aria-pressed="false"><span>Tempo</span><kbd>Alt + T</kbd></button><button type="button" data-go="pipeline" aria-pressed="false"><span>Ciclo di vita</span><kbd>Alt + P</kbd></button><button type="button" data-go="calendar" aria-pressed="false"><span>Calendario</span><kbd>Alt + D</kbd></button><button type="button" data-go="learn" aria-pressed="false"><span>Libri</span><kbd>Alt + L</kbd></button><button type="button" data-go="sal" aria-pressed="false"><span>SAL</span><kbd>Alt + S</kbd></button><button type="button" data-go="notes" aria-pressed="false"><span>Note</span><kbd>Alt + N</kbd></button><button type="button" data-go="accounts" aria-pressed="false"><span>Account</span></button><button type="button" data-go="projects" aria-pressed="false"><span>Progetti</span></button><button type="button" data-go="pickup" aria-pressed="true"><span>Riprendi</span><kbd>Alt + U</kbd></button></div></div>
+ <div class="stage"><button class="shot" type="button"><img id="pagina" loading="lazy" src="img/console/pickup-scuro.webp" width="1600" height="1000" alt="La pagina Riprendi di Twice" data-alt="La pagina {} di Twice"></button><div class="hot" aria-hidden="true"><button type="button" data-go="time" tabindex="-1" title="Tempo"></button><button type="button" data-go="pipeline" tabindex="-1" title="Ciclo di vita"></button><button type="button" data-go="calendar" tabindex="-1" title="Calendario"></button><button type="button" data-go="learn" tabindex="-1" title="Libri"></button><button type="button" data-go="sal" tabindex="-1" title="SAL"></button><button type="button" data-go="notes" tabindex="-1" title="Note"></button><button type="button" data-go="accounts" tabindex="-1" title="Account"></button><button type="button" data-go="projects" tabindex="-1" title="Progetti"></button><button type="button" data-go="pickup" tabindex="-1" title="Riprendi"></button></div></div>
 </div></section>
 
 <section class="data" id="dati"><div class="wrap">
  <h2>Local-first, senza agent in-app</h2>
  <div class="duo">
-  <div><h3>I tuoi dati restano sul tuo PC</h3><p>Twice gira sul tuo computer e salva tutto lì. Niente cloud, meno rischi di fughe di dati e controllo totale su quello che scrivi. Funziona anche senza internet.</p></div>
-  <div><h3>Nessuna AI legge il tuo lavoro</h3><p>Dentro Twice non c’è nessun agent. Le tue note e le informazioni dei tuoi clienti non vengono inviate a nessun modello.</p></div>
+  <div><h3>I tuoi dati restano sul tuo PC</h3><p>Niente cloud e niente account. Quello che scrivi resta sotto il tuo controllo, anche senza internet.</p></div>
+  <div><h3>Nessuna AI legge il tuo lavoro</h3><p>Dentro Twice non c’è nessun agent. Le tue note e le informazioni dei clienti non vanno a nessun modello.</p></div>
  </div>
  <ul>
-  <li><strong>Nessuna registrazione</strong>Non lasci email né dati personali.</li>
+  <li><strong>Cifratura con password</strong>Il vault si apre solo con la tua password.</li>
+  <li><strong>Backup automatico</strong>Ogni giorno o ogni settimana, nella cartella che scegli tu.</li>
   <li><strong>Nessuna connessione nascosta</strong>Twice cerca aggiornamenti solo se lo chiedi tu.</li>
-  <li><strong>Cifratura con password</strong>Proteggi il vault con una password. Può anche bloccarsi da solo quando ti allontani.</li>
-  <li><strong>Backup automatico</strong>Scegli tu la cartella e se farlo ogni giorno o ogni settimana.</li>
-  <li><strong>Esporta e importa</strong>Per passare a un altro PC porti con te un file.</li>
-  <li><strong>Leggera e veloce</strong>Pesa poco più di 3 MB. Si apre subito e inizi a lavorare.</li>
  </ul>
 </div></section>
 
-<section id="metodo"><div class="wrap">
- <div class="head"><h2>Un metodo per la giornata, non solo una lista</h2><p>Pianifichi, sviluppi, rilasci e fai il punto con i colleghi. In ogni momento sai cosa è fatto e cosa manca.</p></div>
+<section id="funzioni"><div class="wrap">
+ <div class="head"><h2>Ogni strumento risolve un problema</h2></div>
 
- <article class="step"><div><b>Riprendi (Pickup)</b><h3>Riprendi da dove avevi lasciato</h3><p>Hai sempre sott’occhio tutte le attività da fare, così non ne perdi di vista nessuna. E con uno sguardo capisci come stanno andando i progetti.</p><p><kbd>Alt + U</kbd></p></div>
+ <article class="step"><div><b>Riprendi</b><h3>Dove ero rimasto?</h3><p>Tutte le attività aperte in una pagina, progetto per progetto.</p><p><kbd>Alt + U</kbd></p></div>
  <button class="shot" type="button"><img loading="lazy" src="img/pickup-dettaglio-scuro.webp" width="1800" height="1200" alt="Riprendi: due progetti in evidenza con le loro attività"></button></article>
 
- <article class="step"><div><b>Ciclo di vita (Pipeline)</b><h3>Per non perdere pezzi</h3><p>Un software ha il suo ciclo di vita. Durante gli sviluppi è facile perdere di vista quali componenti hai costruito e rischi di perderti qualcosa nel passaggio da un ambiente a un altro.</p><p>Pipeline ti aiuta a seguire queste trasformazioni senza lasciare niente indietro.</p><p><kbd>Alt + P</kbd></p></div>
+ <article class="step"><div><b>Ciclo di vita</b><h3>Cosa manca da rilasciare?</h3><p>Passando da un ambiente all’altro è facile perdere pezzi. Qui vedi ogni componente finito e dove deve ancora arrivare.</p><p><kbd>Alt + P</kbd></p></div>
  <button class="shot" type="button"><img loading="lazy" src="img/pipeline-scuro.webp" width="1800" height="1040" alt="Ciclo di vita: componenti finiti divisi tra Sviluppo e Collaudo"></button></article>
 
- <article class="step"><div><b>SAL</b><h3>Arrivi preparato al punto della situazione</h3><p>Per ogni progetto hai la fase in cui si trova e le note su cosa è successo e cosa viene dopo. I SAL passati restano nello storico.</p><p><kbd>Alt + S</kbd></p></div>
+ <article class="step"><div><b>SAL</b><h3>A che punto siamo?</h3><p>La fase di ogni progetto, cosa è successo e cosa viene dopo. Alla riunione arrivi preparato.</p><p><kbd>Alt + S</kbd></p></div>
  <button class="shot" type="button"><img loading="lazy" src="img/sal-scuro.webp" width="1800" height="1000" alt="SAL del giorno: fase e note per ogni progetto"></button></article>
 
- <article class="step"><div><b>Libri (Books)</b><h3>Un problema risolto diventa una lezione</h3><p>Trasformi un’attività in una pagina e la raccogli in un libro per argomento. Il collegamento ti ricorda da quale problema è nata.</p><p><kbd>Alt + L</kbd></p></div>
+ <article class="step"><div><b>Libri</b><h3>Ma questo non l’avevo già risolto?</h3><p>Trasformi un problema risolto in una pagina, e la ritrovi quando ti ricapita.</p><p><kbd>Alt + L</kbd></p></div>
  <button class="shot" type="button"><img loading="lazy" src="img/learn-scuro.webp" width="1800" height="1160" alt="Libri: pagine raccolte per argomento, ogni libro con il suo colore"></button></article>
 </div></section>
 
 <section class="paper"><div class="wrap org">
- <div class="head"><h2>Ogni cosa ha il suo posto</h2><p>Il lavoro è organizzato in modo gerarchico, dal cliente al singolo passo. Così un progetto grande diventa una serie di cose che sai come affrontare.</p></div>
+ <div class="head"><h2>Segna tutto dove ti serve</h2><p>Note, date e documenti stanno accanto al lavoro a cui servono. Così non perdi informazioni e sai sempre dove ritrovarle.</p></div>
  <div class="box b0"><div><strong>Vault</strong><span>Tutto il tuo lavoro</span></div>
  <div class="box b1"><div><strong>Account</strong><span>Il cliente</span></div>
   <div class="box b2"><div><strong>Project</strong><span>Un suo progetto</span></div>
@@ -88,13 +91,18 @@ try{if(localStorage.getItem('tema')==='chiaro')document.documentElement.dataset.
  </div></div></div></div>
 </div></section>
 
-<section id="funzioni"><div class="wrap">
- <div class="head"><h2>Quello che ti serve intorno al lavoro</h2></div>
+<section><div class="wrap">
+ <div class="head"><h2>Ore, scadenze e appunti</h2></div>
  <div class="trio">
-  <figure><button class="shot" type="button"><img loading="lazy" src="img/time-scuro.webp" width="1800" height="1240" alt="Tempo: grafico ad anello con le ore del mese divise per progetto"></button><figcaption><h3>Tempo</h3><p>Avvia un timer su quello che stai facendo. Poi vedi in un grafico quante ore è costato ogni progetto, per settimana, mese o anno. Il report si esporta in CSV o PDF.</p></figcaption></figure>
-  <figure><button class="shot" type="button"><img loading="lazy" src="img/calendar-scuro.webp" width="1800" height="1280" alt="Calendario: scadenze e attività del mese"></button><figcaption><h3>Calendario</h3><p>Scadenze e attività pianificate. Vedi subito cosa ti aspetta nei prossimi giorni.</p></figcaption></figure>
-  <figure><button class="shot" type="button"><img loading="lazy" src="img/notes-scuro.webp" width="1800" height="1280" alt="Una nota con un link a un’attività, un blocco di codice e una lista da spuntare"></button><figcaption><h3>Note</h3><p>Premi <kbd>Alt + N</kbd> e scrivi. Hai sempre una pagina pronta per un appunto al volo, così non ti perdi niente. Dentro ci metti anche codice, liste da spuntare e link ai tuoi progetti.</p></figcaption></figure>
+  <figure><button class="shot" type="button"><img loading="lazy" src="img/time-scuro.webp" width="1800" height="1240" alt="Tempo: grafico ad anello con le ore del mese divise per progetto"></button><figcaption><b>Tempo</b><h3>Quanto ci ho messo?</h3><p>Avvii un timer e il grafico ti mostra dove sono andate le ore. Il report si esporta in CSV o PDF.</p></figcaption></figure>
+  <figure><button class="shot" type="button"><img loading="lazy" src="img/calendar-scuro.webp" width="1800" height="1280" alt="Calendario: scadenze e attività del mese"></button><figcaption><b>Calendario</b><h3>Cosa scade questa settimana?</h3><p>Scadenze e attività pianificate, giorno per giorno.</p></figcaption></figure>
+  <figure><button class="shot" type="button"><img loading="lazy" src="img/notes-scuro.webp" width="1800" height="1280" alt="Una nota con un link a un’attività, un blocco di codice e una lista da spuntare"></button><figcaption><b>Note</b><h3>Dove me lo segno?</h3><p>Premi <kbd>Alt + N</kbd> e scrivi. Con codice, liste da spuntare e link ai tuoi progetti.</p></figcaption></figure>
  </div>
+</div></section>
+
+<section class="paper"><div class="wrap org light">
+ <p class="mega" aria-hidden="true">3 MB</p>
+ <div class="head"><h2>Leggera per davvero</h2><p>Poco più di 3 MB da scaricare. Si apre subito e ha solo quello che serve.</p></div>
 </div></section>
 
 <section><div class="wrap why">
@@ -105,13 +113,10 @@ try{if(localStorage.getItem('tema')==='chiaro')document.documentElement.dataset.
  <p>La uso quotidianamente e continuerò ad aggiornarla curandone i dettagli e lasciando che evolva.</p>
 </div></section>
 
-<section class="get" id="scarica"><div class="wrap org">
- <div class="head"><h2>Prova Twice</h2><p>È gratuita. Serve Windows a 64 bit. Al primo avvio trovi dati di esempio e una breve visita guidata. L’app è in inglese e in italiano: scegli la lingua nelle impostazioni.</p>
+<section class="get" id="scarica"><div class="wrap">
+ <h2>Gratuita, e lo resterà</h2><p>Per Windows a 64 bit, in italiano e in inglese.</p>
  <a class="btn" data-download href="https://github.com/federicomosca/twice/releases/latest">Scarica per Windows</a>
- <p>Codice, versioni e novità sono su <a href="https://github.com/federicomosca/twice">GitHub</a>.</p></div>
- <div class="warn"><h3>Windows potrebbe avvisarti</h3><p>L’installer non ha ancora una firma digitale a pagamento, quindi Windows può mostrare “PC protetto da Windows”. Se l’hai scaricato da qui:</p>
- <ol><li>premi “Ulteriori informazioni”;</li><li>controlla che il nome del file inizi con TWICE;</li><li>premi “Esegui comunque”.</li></ol>
- <p>Su un PC aziendale l’installazione può essere bloccata: in quel caso chiedi a chi lo gestisce.</p></div>
+ <p>Il codice è aperto: lo trovi su <a href="https://github.com/federicomosca/twice">GitHub</a>.</p>
 </div></section>
 </main>
 
