@@ -8,7 +8,7 @@
  const root=document.documentElement;
  const theme=light=>{
   if(light)root.dataset.theme='light';else delete root.dataset.theme;
-  all('.shot img').forEach(i=>{const f=i.getAttribute('src').replace(/(-scuro)?\.webp$/,light?'.webp':'-scuro.webp');if(f!==i.getAttribute('src'))i.src=f});
+  all('.shot img').forEach(i=>{const f=i.getAttribute('src').replace(/(-scuro)?\.webp/,light?'.webp':'-scuro.webp');if(f!==i.getAttribute('src'))i.src=f});
   $('#chiaro').setAttribute('aria-pressed',light);$('#scuro').setAttribute('aria-pressed',!light);
  };
  const choose=light=>{theme(light);try{localStorage.setItem('tema',light?'chiaro':'scuro')}catch{}};
@@ -16,7 +16,7 @@
  $('#scuro').addEventListener('click',()=>choose(false));
  if(root.dataset.theme==='light')theme(true);
  // Console: ogni bottone porta la schermata sulla sua pagina
- const page=$('#pagina'), file=n=>page.getAttribute('src').replace(/[\w]+(-scuro)?\.webp$/,(m,d)=>n+(d||'')+'.webp');
+ const page=$('#pagina'), file=n=>page.getAttribute('src').replace(/\w+(-scuro)?\.webp/,(m,d)=>n+(d||'')+'.webp');
  all('[data-go]').forEach(b=>{
   b.addEventListener('pointerenter',()=>{new Image().src=file(b.dataset.go)});
   b.addEventListener('click',()=>{
