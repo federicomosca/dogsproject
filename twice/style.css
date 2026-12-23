@@ -68,7 +68,6 @@ kbd{font:600 15px Inter,sans-serif;background:var(--paper);border:1px solid var(
 .hot{position:absolute;left:2.03%;top:20.07%;width:19.38%;height:31.00%;display:grid;grid-template-columns:repeat(3,1fr);gap:2.6%}
 .hot button{border:0;padding:0;background:none;border-radius:12%;cursor:pointer}
 .hot button:hover{box-shadow:0 0 0 2px var(--accent)}
-.mega{font-size:clamp(84px,14vw,190px);line-height:.9;font-weight:700;letter-spacing:-.06em;color:var(--accent);white-space:nowrap}
 
 .paper{background:var(--paper)}
 .box{border-radius:20px;padding:20px 24px 24px;display:grid;gap:14px}
@@ -98,7 +97,9 @@ figcaption{display:grid;gap:8px;color:var(--soft)}figcaption h3{color:var(--ink)
 .why{display:grid;gap:18px;font-size:19px}.why>*{max-width:46rem}
 .why p{color:var(--soft)}
 .get{background:var(--get)}
-.get .wrap{display:grid;justify-items:center;gap:18px;text-align:center}
+.get{padding-block:clamp(88px,12vw,168px)}
+.get .wrap{display:grid;justify-items:center;gap:28px;text-align:center;font-size:19px}
+.get .btn{margin-block:16px;font-size:18px;min-height:60px;padding-inline:34px}
 .get p{color:var(--getsoft)}
 .get .btn{background:var(--getbtn);color:var(--getbtnink)}.get .btn:hover{background:var(--getbtnhover)}
 footer{background:var(--deep);color:#d9ebe2;font-size:16px}
