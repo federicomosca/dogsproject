@@ -59,9 +59,9 @@ kbd{font:600 15px Inter,sans-serif;background:var(--paper);border:1px solid var(
 .console>div:first-child{display:grid;gap:16px}
 .console p{color:var(--soft)}
 .keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
-.keys button{font:600 15px/1.25 Inter,"Segoe UI",sans-serif;min-height:84px;padding:10px 6px;display:grid;gap:8px;place-content:center;justify-items:center;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);cursor:pointer}
+.keys button{font:600 15px/1.25 Inter,"Segoe UI",sans-serif;min-height:96px;padding:12px 6px;display:grid;gap:10px;place-content:center;justify-items:center;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);cursor:pointer}
 .keys button:hover{border-color:var(--accent)}
-.keys kbd{font-size:12px;padding:1px 5px}
+.keys svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
 .keys [aria-pressed=true]{background:var(--b2);border-color:var(--b2);color:#fff}
 .stage{position:relative}
 .hot{position:absolute;left:2.03%;top:20.07%;width:19.38%;height:31.00%;display:grid;grid-template-columns:repeat(3,1fr);gap:2.6%}
